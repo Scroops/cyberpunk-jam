@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://0h5xdtkcfmfa"]
+
+[ext_resource type="PackedScene" uid="uid://dl3p6ardnuqcq" path="res://assets/models/pumpkin3.blend" id="1_761d7"]
+
+[node name="pumpkin3" instance=ExtResource("1_761d7")]
