@@ -23,7 +23,7 @@ shadow_enabled = true
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_h2yge")
 
-[node name="IceHex" parent="." instance=ExtResource("1_ig7tw")]
+[node name="IceHexModel" parent="." instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.49912, 0, -1.74596)
 
 [node name="IglooGD" type="Node3D" parent="."]
