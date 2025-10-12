@@ -1,5 +1,12 @@
-[gd_scene load_steps=2 format=3 uid="uid://bhkun6p88nktq"]
+[gd_scene load_steps=3 format=3 uid="uid://bhkun6p88nktq"]
 
 [ext_resource type="PackedScene" uid="uid://bh5u1fuynapr0" path="res://assets/models/IceHex.blend" id="1_vcm1g"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vcm1g"]
+albedo_color = Color(0, 0, 0, 1)
+metallic = 0.2
+
 [node name="IceHex" instance=ExtResource("1_vcm1g")]
+
+[node name="HoneyComb" parent="." index="0"]
+surface_material_override/0 = SubResource("StandardMaterial3D_vcm1g")

@@ -1,5 +1,140 @@
-[gd_scene load_steps=2 format=3 uid="uid://cbbq8dm51blfj"]
+[gd_scene load_steps=5 format=3 uid="uid://cbbq8dm51blfj"]
 
 [ext_resource type="PackedScene" uid="uid://bii2weqf2fqqn" path="res://assets/models/pumpkin4.blend" id="1_0ai7r"]
 
+[sub_resource type="Animation" id="Animation_0ai7r"]
+resource_name = "idle_lit"
+length = 3.0
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("OmniLight3D:light_color:r")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.18666667, 0, 0, 0, 1, -0.09500001, 0, 0, 0),
+"times": PackedFloat32Array(0, 1.12, 1.69)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("OmniLight3D:light_color:g")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2),
+"points": PackedFloat32Array(0.71564627, -0.25, 0, 0.25, 0, 0.0016306043, -0.18666667, 0.11900261, 0, 0, 0.92708933, -0.09500001, -0.15424313, 0, 0),
+"times": PackedFloat32Array(0, 1.12, 1.69)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("OmniLight3D:light_color:b")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2),
+"points": PackedFloat32Array(0.32321513, -0.25, 0, 0.25, 0, 0.09771228, -0.18666667, 0.037583806, 0, 0, 0.15095788, -0.09500001, -0.008874267, 0, 0),
+"times": PackedFloat32Array(0, 1.12, 1.69)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("OmniLight3D:light_color:a")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.18666667, 0, 0, 0, 1, -0.09500001, 0, 0, 0),
+"times": PackedFloat32Array(0, 1.12, 1.69)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("OmniLight3D:light_energy")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 2),
+"points": PackedFloat32Array(0.5, -0.25, 0, 0.25, 0, 1, -0.08166667, -0.083333336, 0, 0, 0.3, -0.16333334, 0.11666667, 0, 0, 0.5, -0.13999999, -0.03333333, 0, 0, 0.8, -0.04833333, -0.050000004, 0, 0),
+"times": PackedFloat32Array(0, 0.49, 1.47, 2.31, 2.6)
+}
+
+[sub_resource type="Animation" id="Animation_h3cbb"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("OmniLight3D:light_color:r")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("OmniLight3D:light_color:g")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0.71564627, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("OmniLight3D:light_color:b")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0.32321513, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("OmniLight3D:light_color:a")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("OmniLight3D:light_energy")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0.5, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_h3cbb"]
+_data = {
+&"RESET": SubResource("Animation_h3cbb"),
+&"idle_lit": SubResource("Animation_0ai7r")
+}
+
 [node name="pumpkin4" instance=ExtResource("1_0ai7r")]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="2"]
+light_color = Color(1, 0.71564627, 0.32321513, 1)
+light_energy = 0.5
+omni_range = 1.121
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="3"]
+libraries = {
+&"": SubResource("AnimationLibrary_h3cbb")
+}
+autoplay = "idle_lit"

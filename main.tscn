@@ -1,9 +1,15 @@
-[gd_scene load_steps=5 format=3 uid="uid://bllgug0txmasu"]
+[gd_scene load_steps=11 format=3 uid="uid://njlic4vy0bmr"]
 
-[ext_resource type="PackedScene" uid="uid://bh5u1fuynapr0" path="res://assets/models/IceHex.blend" id="1_ig7tw"]
+[ext_resource type="AudioStream" uid="uid://caf02b4rlud5h" path="res://assets/audio/music/Cyberpunk-Jam-Music/export/Cyberpunk-Jam-Music.ogg" id="1_lquwl"]
+[ext_resource type="PackedScene" uid="uid://dl3p6ardnuqcq" path="res://assets/models/pumpkin3.blend" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://beisehi5f1qve" path="res://models/pumpkin_7.tscn" id="2_7mycd"]
+[ext_resource type="PackedScene" uid="uid://cbbq8dm51blfj" path="res://models/pumpkin_4.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://bg60bco0fcec8" path="res://models/pumpkin_5.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://cn66tdw0ouix2" path="res://entities/floor_grate.tscn" id="4_lquwl"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ig7tw"]
-sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+sky_top_color = Color(0.12142515, 0.07113307, 0.29129463, 1)
+sky_horizon_color = Color(0.6862745, 0.09007874, 0.1737607, 1)
 ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
 
 [sub_resource type="Sky" id="Sky_0xm2m"]
@@ -14,21 +20,69 @@ background_mode = 2
 sky = SubResource("Sky_0xm2m")
 tonemap_mode = 2
 
-[node name="Node" type="Node"]
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_1bvp3"]
+height = 1.2379942
+radius = 0.7314453
+
+[node name="Game" type="Node"]
+
+[node name="Track1" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_lquwl")
+autoplay = true
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.866023, -0.433016, 0.250001, 0, 0.499998, 0.866027, -0.500003, 0.749999, -0.43301, 0, 0, 0)
+light_color = Color(1, 0.88564306, 0.13155586, 1)
 shadow_enabled = true
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_h2yge")
 
-[node name="IceHex" parent="." instance=ExtResource("1_ig7tw")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.49912, 0, -1.74596)
+[node name="RigidBody3D" type="RigidBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8915689, 0)
+
+[node name="pumpkin7" parent="RigidBody3D" instance=ExtResource("2_7mycd")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.046530247, 0)
+shape = SubResource("CylinderShape3D_1bvp3")
+metadata/_edit_lock_ = true
 
 [node name="IglooGD" type="Node3D" parent="."]
 
 [node name="SpringArm3D" type="SpringArm3D" parent="IglooGD"]
 transform = Transform3D(1, 0, 0, 0, 0.978917, 0.204257, 0, -0.204257, 0.978917, 0, 1.12082, 2.17424)
 
-[node name="Camera3D" type="Camera3D" parent="IglooGD/SpringArm3D"]
+[node name="E_Pumkin3" type="RigidBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1614451, 5.8748307, -0.8332844)
+
+[node name="pumpkin3" parent="E_Pumkin3" instance=ExtResource("2_0xm2m")]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="E_Pumkin3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.046530247, 0)
+shape = SubResource("CylinderShape3D_1bvp3")
+metadata/_edit_lock_ = true
+
+[node name="E_Pumpkin4" type="RigidBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.6617436, 0)
+
+[node name="pumpkin4" parent="E_Pumpkin4" instance=ExtResource("3_h2yge")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="E_Pumpkin4"]
+shape = SubResource("CylinderShape3D_1bvp3")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.97891736, 0.20425712, 0, -0.20425712, 0.97891736, -0.23458314, 1.2920208, 5.184103)
+current = true
+
+[node name="FloorGrate" parent="." instance=ExtResource("4_lquwl")]
+
+[node name="E_Pumpkin5" type="RigidBody3D" parent="."]
+transform = Transform3D(0.8718813, -0.48971725, 0, 0.48971725, 0.8718813, 0, 0, 0, 1, 0, 2.4493592, 0)
+
+[node name="pumpkin5" parent="E_Pumpkin5" instance=ExtResource("4_1bvp3")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="E_Pumpkin5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.046530247, 0)
+shape = SubResource("CylinderShape3D_1bvp3")

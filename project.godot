@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Cyberpunk-Jam"
-run/main_scene="uid://bllgug0txmasu"
-config/features=PackedStringArray("4.4", "GL Compatibility")
+run/main_scene="uid://njlic4vy0bmr"
+config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
 
 [rendering]
 

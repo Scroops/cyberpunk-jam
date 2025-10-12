@@ -1,0 +1,21 @@
+[gd_scene load_steps=6 format=3 uid="uid://beisehi5f1qve"]
+
+[ext_resource type="PackedScene" uid="uid://c6jd20mh518ic" path="res://assets/models/pumpkin7.blend" id="1_t0tll"]
+[ext_resource type="Shader" uid="uid://cl5i81o8ajari" path="res://models/pumpkin_7_RedEye.gdshader" id="2_xu0px"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3vuey"]
+render_priority = 0
+shader = ExtResource("2_xu0px")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t0tll"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xu0px"]
+albedo_color = Color(0.10602677, 0.10602677, 0.10602677, 1)
+
+[node name="pumpkin7" instance=ExtResource("1_t0tll")]
+
+[node name="PumpkinBody" parent="." index="1"]
+surface_material_override/1 = SubResource("ShaderMaterial_3vuey")
+surface_material_override/2 = SubResource("StandardMaterial3D_t0tll")
+surface_material_override/3 = SubResource("StandardMaterial3D_xu0px")
