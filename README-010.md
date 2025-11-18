@@ -9,8 +9,10 @@ This repo has my entries in the cyberpunk jam
 
 ## res
 - Hexagonal meshes in Blender: https://www.youtube.com/watch?v=NvrINaAL5zE&t
-- https://github.com/cloudofoz/godot-smashthemesh/tree/main/addons/smash_the_mesh
-
+- SmashTheMesh:
+	- Git: https://github.com/cloudofoz/godot-smashthemesh/tree/main/addons/smash_the_mesh
+	- Demo vid: https://www.youtube.com/watch?v=qMXZnxzWs8s
+- Godot Edghe Outliner: https://github.com/blackears/godotEdgeOutliner
 
 ## Ideation
 
@@ -37,4 +39,4 @@ This repo has my entries in the cyberpunk jam
 	- Hex
 		- wand shoots "magic" and explodes the Pumpkin at range
 	- Exploding pumpkin
-		- deals melle damage, so it is a good idea to bite it, instead of shooting it
+		- deals melee damage, so it is a good idea to bite it, instead of shooting it
