@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <instant>
+  <LastUsedSnapshot name="Cyberpunk-Jam-Music"/>
   <Main x="0" y="0" w="1440" h="872" current-tab="editor"/>
   <Editor id="46" edit-horizontal-pane-pos="0.89999997615814209" notebook-shrunk="0" edit-vertical-pane-pos="0.89999997615814209" mixer-width="Wide" zoom-focus="ZoomFocusPlayhead" zoom="610" grid-type="GridTypeBeatDiv4" snap-mode="SnapMagnetic" internal-grid-type="GridTypeBeat" internal-snap-mode="SnapOff" pre-internal-grid-type="GridTypeBeatDiv4" pre-internal-snap-mode="SnapMagnetic" edit-point="EditAtPlayhead" visible-track-count="-1" marker-click-behavior="MarkerClickSelectOnly" draw-length="GridTypeNone" draw-velocity="-1" draw-channel="-1" playhead="0" left-frame="0" y-origin="0" maximised="0" follow-playhead="0" stationary-playhead="0" mouse-mode="MouseContent" join-object-range="1" show-editor-mixer="1" show-editor-list="0" editor-list-page="0" show-marker-lines="0" show-touched-automation="0" nudge-clock-value="a1296540000@a0">
     <Window name="Editor" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1" tabbed="1"/>
@@ -8,9 +9,7 @@
       <Release/>
     </Buttons>
     <Selection>
-      <Regions>
-        <Region id="8503"/>
-      </Regions>
+      <StripableView id="258"/>
     </Selection>
     <EditorLocations clock-mode="Timecode"/>
   </Editor>
@@ -43,4 +42,7 @@
     <Clock name="ToolbarTimeInfo-selection-end" mode="Timecode" on="0"/>
     <Clock name="ToolbarTimeInfo-selection-length" mode="Timecode" on="0"/>
   </ClockModes>
+  <VirtualKeyboard Channel="1" Transpose="0" KeyVelocity="100" Octave="4" Range="7" CC-0="7" CC-1="8" CC-2="91" CC-3="93">
+    <Window name="virtual-keyboard" visible="1" x-off="262" y-off="131" x-size="750" y-size="182"/>
+  </VirtualKeyboard>
 </instant>

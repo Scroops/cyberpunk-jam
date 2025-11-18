@@ -1,13 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <UndoHistory>
   <UndoTransaction tv-sec="1759822381" tv-usec="483569" name="create region">
-    <StatefulDiffCommand obj-id="249" type-name="N6ARDOUR12MidiPlaylistE">
-      <Changes>
-        <Regions>
-          <Add id="8503"/>
-        </Regions>
-      </Changes>
-    </StatefulDiffCommand>
     <MementoCommand obj-id="50" type-name="16SelectionMemento">
       <SelectionMemento mouse-mode="MouseDraw" zoom="610" left-frame="0" y-origin="0">
         <Selection>
@@ -131,4 +124,5 @@
       </SelectionMemento>
     </MementoCommand>
   </UndoTransaction>
+  <UndoTransaction tv-sec="1761246371" tv-usec="194585" name="capture"/>
 </UndoHistory>
