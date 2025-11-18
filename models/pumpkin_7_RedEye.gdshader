@@ -1,5 +1,6 @@
 shader_type spatial;
 
+const float radius = 0.015;
 void vertex() {
 	// Called for every vertex the material is visible on.
 }
@@ -17,7 +18,7 @@ void fragment() {
 		, 1.0
 		);
 	clr = vec3(0.0, 0.0, 0.0);
-	if (distance(iris, UV) < 0.005) {
+	if (distance(iris, UV) < radius) {
 		clr = vec3(1.0, 0.0, 0.0);
 	}
 	ALBEDO = clr * 5.0;
